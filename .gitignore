@@ -1,0 +1,13 @@
+# Entornos virtuales locales
+.venv/
+.venvs/
+venv/
+
+# Archivos generados por Python
+__pycache__/
+*.py[cod]
+
+# Configuracion local y secretos
+.env
+.env.*
+!.env.example
