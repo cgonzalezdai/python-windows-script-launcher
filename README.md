@@ -87,6 +87,10 @@ La versión de ejemplo se ha comprobado en Windows con Python 3.14.10, requests 
 - No gestiona varias versiones de Python, ejecuciones concurrentes ni migraciones entre equipos. Para proyectos más complejos pueden resultar más apropiadas otras herramientas de gestión de dependencias.
 - La validación descrita corresponde a un equipo Windows; no implica compatibilidad con todas las versiones ni con todas las configuraciones posibles.
 
+## Lab relacionado
+
+[Ejecutar scripts Python en Windows sin gestionar entornos virtuales a mano](https://claudiogonzalez.es/lab/ejecutar-scripts-python-en-windows/).
+
 ## Licencia
 
 [MIT](LICENSE).
